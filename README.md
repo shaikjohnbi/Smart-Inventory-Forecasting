@@ -1,5 +1,8 @@
 
 # Smart Retail Demand Forecasting & Inventory Intelligence
+## Dashboard Preview
+
+![Smart Retail Demand Forecasting Dashboard](assets/dashboard.png)
 
 An end-to-end retail analytics and machine learning project that analyzes historical store sales, predicts demand, and generates inventory replenishment recommendations.
 
