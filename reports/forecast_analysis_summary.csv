@@ -1,0 +1,7 @@
+Metric,Value
+Total Test Records,162162.0
+Actual Total Sales,77833247.97618501
+Predicted Total Sales,77175574.37484027
+Mean Absolute Error,64.95592186278635
+Mean Prediction Error,4.055657930617023
+Maximum Absolute Error,13119.154071658835
